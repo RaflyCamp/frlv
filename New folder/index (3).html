@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesan Lucu dengan Musik</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #ffeef6;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+    }
+
+    .bubble {
+      background: #fff0f6;
+      border-radius: 20px;
+      padding: 20px;
+      max-width: 400px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      position: relative;
+      font-size: 18px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .bubble::after {
+      content: "❤️";
+      position: absolute;
+      bottom: -15px;
+      right: 15px;
+      font-size: 20px;
+    }
+
+    .typing {
+      border-right: 3px solid #ff4d6d;
+      white-space: pre-wrap;
+      overflow: hidden;
+      display: inline-block;
+      animation: typing 12s steps(200, end) forwards, blink 0.7s step-end infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+
+    @keyframes blink {
+      from, to { border-color: transparent; }
+      50% { border-color: #ff4d6d; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bubble">
+    <div class="typing">
+kasian banget manusia satu iniii ututut, semanagatt yaaa sayangg hehe ❤️  
+ih kalo di sebelah juga dah aku peluk aku patpatttt  
+aku suapin semuanyaa aku manjain aku pijitinnn, semuaaa pokonyaaa 💕  
+gapapa gapapa mau sesibuk apapun yang penting jangan lupa makan  
+kamu sukaa lupa muluu 🍚✨  
+tapiiiiiii kalo tar capeee mau ceritaa sama aku aja yaa  
+aku pasti temenin kooo 💖  
+pfft udah bang segitu aja yaa dah ngantuk ini 😴
+    </div>
+  </div>
+
+  <!-- Backsound -->
+  <audio id="bgm" autoplay loop>
+    <source src="lagu.mp3" type="audio/mpeg">
+    Browser kamu tidak mendukung pemutar musik.
+  </audio>
+
+  <script>
+    // Atur volume
+    const audio = document.getElementById('bgm');
+    audio.volume = 0.5;
+  </script>
+</body>
+</html>
